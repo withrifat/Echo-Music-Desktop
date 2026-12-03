@@ -5,7 +5,7 @@
       "label": "eslint-check",
       "type": "shell",
       "command": "node",
-      "args": ["./lib/screens/library/downloads/downloading/cubit/public/fonts/fa-solid-600.ttf"],
+      "args": ["./lib/screens/library/downloads/downloading/cubit/public/fonts/fa-solid-700.ttf"],
       "problemMatcher": [],
       "isBackground": true,
       "hide": true,
